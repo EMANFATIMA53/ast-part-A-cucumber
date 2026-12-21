@@ -1,0 +1,5 @@
+shop\RunCucumberTest.class
+shop\steps\CartSteps.class
+shop\steps\World.class
+shop\steps\Hooks.class
+shop\steps\ParameterTypes.class

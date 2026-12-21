@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="shop.RunCucumberTest" time="1.023" tests="18" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\fawad\Documents\PartA-Cucumber-ShoppingCart\partA-cucumber\target\test-classes;C:\Users\fawad\Documents\PartA-Cucumber-ShoppingCart\partA-cucumber\target\classes;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\fawad\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.1\cucumber-junit-platform-engine-7.18.1.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\fawad\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-picocontainer\7.18.1\cucumber-picocontainer-7.18.1.jar;C:\Users\fawad\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="cucumber.junit-platform.naming-strategy" value="long"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Karachi"/>
+    <property name="user.country.format" value="PK"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\fawad\AppData\Local\Temp\surefire2560835995920302737\surefirebooter-20261221185425993_3.jar C:\Users\fawad\AppData\Local\Temp\surefire2560835995920302737 2026-12-21T18-54-25_737-jvmRun1 surefire-20261221185425993_1tmp surefire_0-20261221185425993_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\fawad\Documents\PartA-Cucumber-ShoppingCart\partA-cucumber\target\test-classes;C:\Users\fawad\Documents\PartA-Cucumber-ShoppingCart\partA-cucumber\target\classes;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\fawad\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\fawad\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\fawad\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.1\cucumber-junit-platform-engine-7.18.1.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\fawad\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\fawad\.m2\repository\io\cucumber\cucumber-picocontainer\7.18.1\cucumber-picocontainer-7.18.1.jar;C:\Users\fawad\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\fawad\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\fawad"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\fawad\Documents\PartA-Cucumber-ShoppingCart\partA-cucumber"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\fawad\AppData\Local\Temp\surefire2560835995920302737\surefirebooter-20261221185425993_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.4.1+1-LTS"/>
+    <property name="user.name" value="fawad"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-25.0.4.1+1"/>
+    <property name="localRepository" value="C:\Users\fawad\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\fawad\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.4.1"/>
+    <property name="user.dir" value="C:\Users\fawad\Documents\PartA-Cucumber-ShoppingCart\partA-cucumber"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\apache-maven-3.10.3\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.4.101-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\WSL\;C:\Program Files\apache-maven-3.10.3\bin;C:\apache-maven-3.10.3\bin;C:\apache-maven-3.10.3-bin\apache-maven-3.10.3\bin;C:\Users\fawad\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\fawad\AppData\Local\Programs\Python\Python312\;C:\Users\fawad\AppData\Local\Programs\Python\Launcher\;C:\Users\fawad\AppData\Local\Microsoft\WindowsApps;C:\Users\fawad\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\fawad\AppData\Roaming\npm;C:\Users\fawad\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="25.0.4.1+1-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="Shopping Cart - Add one item to the cart" classname="Shopping Cart" time="0.216">
+    <system-out><![CDATA[
+@regression @smoke
+Scenario: Add one item to the cart &amp#27;[90m# features/cart.feature:16&amp#27;[0m
+[BEFORE] Fresh cart created for: Add one item to the cart
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m              &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m   &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m   &amp#27;[90m# shop.steps.CartSteps.the_cart_contains(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$2.00&amp#27;[0m        &amp#27;[90m# shop.steps.CartSteps.the_subtotal_is(int)&amp#27;[0m
+[AFTER] Add one item to the cart -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Adding the same item twice increases its quantity" classname="Shopping Cart" time="0.018">
+    <system-out><![CDATA[
+@regression @smoke
+Scenario: Adding the same item twice increases its quantity &amp#27;[90m# features/cart.feature:22&amp#27;[0m
+[BEFORE] Fresh cart created for: Adding the same item twice increases its quantity
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                       &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                            &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                             &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart contains &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m                            &amp#27;[90m# shop.steps.CartSteps.the_cart_contains(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$4.00&amp#27;[0m                                 &amp#27;[90m# shop.steps.CartSteps.the_subtotal_is(int)&amp#27;[0m
+[AFTER] Adding the same item twice increases its quantity -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Remove an item from the cart" classname="Shopping Cart" time="0.019">
+    <system-out><![CDATA[
+@regression
+Scenario: Remove an item from the cart      &amp#27;[90m# features/cart.feature:28&amp#27;[0m
+[BEFORE] Fresh cart created for: Remove an item from the cart
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                       &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m      &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m        &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI remove &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m from the cart&amp#27;[0m    &amp#27;[90m# shop.steps.CartSteps.i_remove_from_the_cart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart does not contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m &amp#27;[90m# shop.steps.CartSteps.the_cart_does_not_contain(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$40.00&amp#27;[0m                &amp#27;[90m# shop.steps.CartSteps.the_subtotal_is(int)&amp#27;[0m
+[AFTER] Remove an item from the cart -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - An empty cart has a total of $0" classname="Shopping Cart" time="0.014">
+    <system-out><![CDATA[
+@regression
+Scenario: An empty cart has a total of $0 &amp#27;[90m# features/cart.feature:35&amp#27;[0m
+[BEFORE] Fresh cart created for: An empty cart has a total of $0
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                     &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m              &amp#27;[90m# shop.steps.CartSteps.the_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total is &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                  &amp#27;[90m# shop.steps.CartSteps.the_total_is(int)&amp#27;[0m
+[AFTER] An empty cart has a total of $0 -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Subtotal of mixed items is summed correctly" classname="Shopping Cart" time="0.021">
+    <system-out><![CDATA[
+@regression
+Scenario: Subtotal of mixed items is summed correctly &amp#27;[90m# features/cart.feature:39&amp#27;[0m
+[BEFORE] Fresh cart created for: Subtotal of mixed items is summed correctly
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                 &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                      &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                  &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                  &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$49.00&amp#27;[0m                         &amp#27;[90m# shop.steps.CartSteps.the_subtotal_is(int)&amp#27;[0m
+[AFTER] Subtotal of mixed items is summed correctly -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Shipping is charged on a small order" classname="Shopping Cart" time="0.041">
+    <system-out><![CDATA[
+@regression @smoke
+Scenario: Shipping is charged on a small order &amp#27;[90m# features/cart.feature:46&amp#27;[0m
+[BEFORE] Fresh cart created for: Shipping is charged on a small order
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                          &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m          &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m           &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                   &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total is &amp#27;[0m&amp#27;[32m&amp#27;[1m$50.00&amp#27;[0m                      &amp#27;[90m# shop.steps.CartSteps.the_total_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total in dollars is &amp#27;[0m&amp#27;[32m&amp#27;[1m50.0&amp#27;[0m             &amp#27;[90m# shop.steps.CartSteps.the_total_in_dollars_is(double)&amp#27;[0m
+[AFTER] Shipping is charged on a small order -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Shipping is free when the discounted subtotal reaches $50" classname="Shopping Cart" time="0.013">
+    <system-out><![CDATA[
+@regression
+Scenario: Shipping is free when the discounted subtotal reaches $50 &amp#27;[90m# features/cart.feature:53&amp#27;[0m
+[BEFORE] Fresh cart created for: Shipping is free when the discounted subtotal reaches $50
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                               &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                             &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                                        &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe total is &amp#27;[0m&amp#27;[32m&amp#27;[1m$60.00&amp#27;[0m                                           &amp#27;[90m# shop.steps.CartSteps.the_total_is(int)&amp#27;[0m
+[AFTER] Shipping is free when the discounted subtotal reaches $50 -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Adding a quantity of zero is refused" classname="Shopping Cart" time="0.014">
+    <system-out><![CDATA[
+@regression @negative
+Scenario: Adding a quantity of zero is refused                           &amp#27;[90m# features/cart.feature:63&amp#27;[0m
+[BEFORE] Fresh cart created for: Adding a quantity of zero is refused
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI try to add &amp#27;[0m&amp#27;[32m&amp#27;[1m0&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                                  &amp#27;[90m# shop.steps.CartSteps.i_try_to_add(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action is rejected with message &amp#27;[0m&amp#27;[32m&amp#27;[1m"Quantity must be at least 1"&amp#27;[0m &amp#27;[90m# shop.steps.CartSteps.the_action_is_rejected_with_message(java.lang.String)&amp#27;[0m
+[AFTER] Adding a quantity of zero is refused -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Adding an eleventh unit of an item is refused" classname="Shopping Cart" time="0.012">
+    <system-out><![CDATA[
+@regression @negative
+Scenario: Adding an eleventh unit of an item is refused                               &amp#27;[90m# features/cart.feature:68&amp#27;[0m
+[BEFORE] Fresh cart created for: Adding an eleventh unit of an item is refused
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                                                 &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m10&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                                                    &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI try to add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                                               &amp#27;[90m# shop.steps.CartSteps.i_try_to_add(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action is rejected with message &amp#27;[0m&amp#27;[32m&amp#27;[1m"Cannot have more than 10 of any one item"&amp#27;[0m &amp#27;[90m# shop.steps.CartSteps.the_action_is_rejected_with_message(java.lang.String)&amp#27;[0m
+[AFTER] Adding an eleventh unit of an item is refused -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - A removed item must not remain in the cart" classname="Shopping Cart" time="0.013">
+    <system-out><![CDATA[
+@regression @negative
+Scenario: A removed item must not remain in the cart &amp#27;[90m# features/cart.feature:74&amp#27;[0m
+[BEFORE] Fresh cart created for: A removed item must not remain in the cart
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m             &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI remove &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m&amp#27;[32m from the cart&amp#27;[0m           &amp#27;[90m# shop.steps.CartSteps.i_remove_from_the_cart(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart does not contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m        &amp#27;[90m# shop.steps.CartSteps.the_cart_does_not_contain(java.lang.String)&amp#27;[0m
+[AFTER] A removed item must not remain in the cart -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Adding several items from a data table" classname="Shopping Cart" time="0.019">
+    <system-out><![CDATA[
+@regression @regression
+Scenario: Adding several items from a data table &amp#27;[90m# features/cart.feature:109&amp#27;[0m
+[BEFORE] Fresh cart created for: Adding several items from a data table
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                            &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe customer adds these items:&amp#27;[0m            &amp#27;[90m# shop.steps.CartSteps.the_customer_adds_these_items(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | item       | quantity |
+    | Pen        | 3        |
+    | Notebook   | 2        |
+    | Headphones | 1        |
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe cart has &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m line items&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.the_cart_has_line_items(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$76.00&amp#27;[0m                     &amp#27;[90m# shop.steps.CartSteps.the_subtotal_is(int)&amp#27;[0m
+[AFTER] Adding several items from a data table -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Invalid discount code raises a clear error" classname="Shopping Cart" time="0.009">
+    <system-out><![CDATA[
+@regression @negative
+Scenario: Invalid discount code raises a clear error      &amp#27;[90m# features/cart.feature:123&amp#27;[0m
+[BEFORE] Fresh cart created for: Invalid discount code raises a clear error
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                     &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Pen"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                         &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI try to apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"HALFOFF"&amp#27;[0m         &amp#27;[90m# shop.steps.CartSteps.i_try_to_apply_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe action is rejected with message &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid code"&amp#27;[0m &amp#27;[90m# shop.steps.CartSteps.the_action_is_rejected_with_message(java.lang.String)&amp#27;[0m
+[AFTER] Invalid discount code raises a clear error -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Discount codes and shipping boundaries - Examples - Example #1.1" classname="Shopping Cart - Discount codes and shipping boundaries - Examples" time="0.018">
+    <system-out><![CDATA[
+@regression @regression
+Scenario Outline: Discount codes and shipping boundaries &amp#27;[90m# features/cart.feature:97&amp#27;[0m
+[BEFORE] Fresh cart created for: Discount codes and shipping boundaries
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Headphones"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                  &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.i_apply_the_discount_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe discounted subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$54.00&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.the_discounted_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                              &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+[AFTER] Discount codes and shipping boundaries -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Discount codes and shipping boundaries - Examples - Example #1.2" classname="Shopping Cart - Discount codes and shipping boundaries - Examples" time="0.023">
+    <system-out><![CDATA[
+@regression @regression
+Scenario Outline: Discount codes and shipping boundaries &amp#27;[90m# features/cart.feature:98&amp#27;[0m
+[BEFORE] Fresh cart created for: Discount codes and shipping boundaries
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                    &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.i_apply_the_discount_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe discounted subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$4.50&amp#27;[0m                  &amp#27;[90m# shop.steps.CartSteps.the_discounted_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                              &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+[AFTER] Discount codes and shipping boundaries -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Discount codes and shipping boundaries - Examples - Example #1.3" classname="Shopping Cart - Discount codes and shipping boundaries - Examples" time="0.011">
+    <system-out><![CDATA[
+@regression @regression
+Scenario Outline: Discount codes and shipping boundaries &amp#27;[90m# features/cart.feature:99&amp#27;[0m
+[BEFORE] Fresh cart created for: Discount codes and shipping boundaries
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                    &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE20"&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.i_apply_the_discount_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe discounted subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$80.00&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.the_discounted_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                              &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+[AFTER] Discount codes and shipping boundaries -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Discount codes and shipping boundaries - Examples - Example #1.4" classname="Shopping Cart - Discount codes and shipping boundaries - Examples" time="0.011">
+    <system-out><![CDATA[
+@regression @regression
+Scenario Outline: Discount codes and shipping boundaries &amp#27;[90m# features/cart.feature:100&amp#27;[0m
+[BEFORE] Fresh cart created for: Discount codes and shipping boundaries
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                    &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE20"&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.i_apply_the_discount_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe discounted subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$96.00&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.the_discounted_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$0.00&amp#27;[0m                              &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+[AFTER] Discount codes and shipping boundaries -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Discount codes and shipping boundaries - Examples - Example #1.5" classname="Shopping Cart - Discount codes and shipping boundaries - Examples" time="0.012">
+    <system-out><![CDATA[
+@regression @regression
+Scenario Outline: Discount codes and shipping boundaries &amp#27;[90m# features/cart.feature:101&amp#27;[0m
+[BEFORE] Fresh cart created for: Discount codes and shipping boundaries
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Backpack"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                    &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.i_apply_the_discount_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe discounted subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$36.00&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.the_discounted_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                              &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+[AFTER] Discount codes and shipping boundaries -> PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Shopping Cart - Discount codes and shipping boundaries - Examples - Example #1.6" classname="Shopping Cart - Discount codes and shipping boundaries - Examples" time="0.01">
+    <system-out><![CDATA[
+@regression @regression
+Scenario Outline: Discount codes and shipping boundaries &amp#27;[90m# features/cart.feature:102&amp#27;[0m
+[BEFORE] Fresh cart created for: Discount codes and shipping boundaries
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man empty cart&amp#27;[0m                                    &amp#27;[90m# shop.steps.CartSteps.an_empty_cart()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI add &amp#27;[0m&amp#27;[32m&amp#27;[1m10&amp#27;[0m&amp#27;[32m &amp#27;[0m&amp#27;[32m&amp#27;[1m"Notebook"&amp#27;[0m&amp#27;[32m to the cart&amp#27;[0m                   &amp#27;[90m# shop.steps.CartSteps.i_add_items(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI apply the discount code &amp#27;[0m&amp#27;[32m&amp#27;[1m"SAVE10"&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.i_apply_the_discount_code(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe discounted subtotal is &amp#27;[0m&amp#27;[32m&amp#27;[1m$45.00&amp#27;[0m                 &amp#27;[90m# shop.steps.CartSteps.the_discounted_subtotal_is(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe shipping is &amp#27;[0m&amp#27;[32m&amp#27;[1m$5.00&amp#27;[0m                              &amp#27;[90m# shop.steps.CartSteps.the_shipping_is(int)&amp#27;[0m
+[AFTER] Discount codes and shipping boundaries -> PASSED
+]]></system-out>
+  </testcase>
+</testsuite>
